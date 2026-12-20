@@ -262,21 +262,21 @@ ul {
 }
 
 .theme-btn {
-  width: 46px;
-  height: 46px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--border-color);
-  color: var(--text-primary);
-  font-size: 1.2rem;
-  font-family: inherit; /* یا system-ui, sans-serif */
-  border-radius: 50%;
-  cursor: pointer;
-  line-height: 1;
-  transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;  /* عرض و ارتفاع برابر برای دایره کامل */
+    height: 42px;
+    padding: 0;   /* با داشتن عرض و ارتفاع ثابت، نیازی به پدینگ نیست */
+    
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    border-radius: 50%;
+    cursor: pointer;
+    line-height: 1;
+    transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
 }
 
 .theme-btn:hover {
