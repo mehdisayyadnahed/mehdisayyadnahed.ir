@@ -1449,3 +1449,11 @@ span.lang-fa, span.lang-en {
     right: auto !important;
     left: -6px !important;
 }
+
+.tech-tags span.lang-fa {
+    font-family: 'Vazirmatn', sans-serif !important;
+}
+
+.tech-tags span.lang-en {
+    font-family: 'Poppins', sans-serif !important;
+}
