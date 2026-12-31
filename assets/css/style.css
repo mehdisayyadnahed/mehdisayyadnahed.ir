@@ -1457,3 +1457,28 @@ span.lang-fa, span.lang-en {
 .tech-tags span.lang-en {
     font-family: 'Poppins', sans-serif !important;
 }
+
+.tech-tags > span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    line-height: 1.2;
+}
+
+.tech-tags > span > i {
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tech-tags span.lang-fa {
+    font-family: 'Vazirmatn', sans-serif !important;
+    line-height: 1.2;
+}
+
+.tech-tags span.lang-en {
+    font-family: 'Poppins', sans-serif !important;
+    line-height: 1.2;
+}
